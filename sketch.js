@@ -63,6 +63,9 @@ function setup() {
   posXbird = width;
   posXboat = width;
 
+  function mousePressed(){
+    userStartsAudio()
+  }
   
   }
 
