@@ -34,6 +34,10 @@ function preload() {
   final = loadImage("assets/final.png");
 }
 
+function mousePressed(){
+    userStartsAudio()
+  }
+
 function setup() {
   createCanvas(600, 600);
 
@@ -63,9 +67,6 @@ function setup() {
   posXbird = width;
   posXboat = width;
 
-  function mousePressed(){
-    userStartsAudio()
-  }
   
   }
 
