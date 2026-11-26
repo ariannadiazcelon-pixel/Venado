@@ -24,9 +24,9 @@ function preload() {
   miCancion = loadSound("assets/cancion.mp3");
   miNovelon = loadSound("assets/miNovelon.mp3");
 
-  fondo1 = loadImage("/assets/fondo2.png");
-  mountains = loadImage("/assets/Mountains.png");
-  bird = loadImage("/assets/bird1.png");
+  fondo1 = loadImage("assets/fondo2.png");
+  mountains = loadImage("assets/Mountains.png");
+  bird = loadImage("assets/bird1.png");
   boat = loadImage("assets/boat.png");
   maiz = loadImage("assets/miaz.png");
   crow = loadImage("assets/crow.png");
